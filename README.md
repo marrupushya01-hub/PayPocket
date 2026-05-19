@@ -77,7 +77,7 @@ VITE_API_KEY=your_api_key
 
 ##  Author
 
-**Mahesh**
+**Pusya**
 GitHub: https://github.com/marrupushya01-hub
 
 ---
